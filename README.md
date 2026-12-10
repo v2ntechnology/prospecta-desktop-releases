@@ -11,12 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Baixar o Prospecta" src="https://img.shields.io/github/v/release/v2ntechnology/prospecta-desktop-releases?label=baixar&style=for-the-badge&color=6ca33c&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/v2ntechnology/prospecta-desktop-releases/releases/latest/download/Prospecta-Setup.exe"><img alt="Baixar o Prospecta" src="https://img.shields.io/github/v/release/v2ntechnology/prospecta-desktop-releases?label=baixar&style=for-the-badge&color=6ca33c&logo=windows&logoColor=white"></a>
   &nbsp;
   <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20e%2011-6ca33c?style=for-the-badge">
 </p>
 
-<p align="center"><sub>Este repositório guarda <b>só os instaladores</b>. Não tem código aqui.</sub></p>
+<p align="center"><sub>Clique no botão verde e o instalador baixa na hora (sempre a versão mais recente).<br>
+Este repositório guarda <b>só os instaladores</b>. Não tem código aqui.</sub></p>
 
 ---
 
@@ -61,7 +62,7 @@ Em muitos computadores ele já vem desligado. No Windows 10, esse recurso não e
 
 ## Instalar
 
-1. Baixe o **`Prospecta-Setup-<versão>.exe`** em [Releases](../../releases/latest).
+1. **[Clique aqui para baixar o instalador](https://github.com/v2ntechnology/prospecta-desktop-releases/releases/latest/download/Prospecta-Setup.exe)**: o download começa na hora e é sempre a versão mais recente.
 2. Dê dois cliques no arquivo baixado.
 3. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações** e depois em
    **Executar assim mesmo**. O aviso aparece porque o programa não tem assinatura digital paga; não é vírus.
@@ -115,7 +116,7 @@ quanto tempo falta. Quando termina, entra sozinho no Prospecta. Nas próximas ve
 
 ## Atualizar para uma versão nova
 
-1. Baixe o instalador novo em [Releases](../../releases/latest).
+1. Baixe o instalador novo **[clicando aqui](https://github.com/v2ntechnology/prospecta-desktop-releases/releases/latest/download/Prospecta-Setup.exe)** (é sempre a versão mais recente).
 2. Rode por cima, do mesmo jeito que na instalação.
 
 O instalador **fecha o Prospecta se estiver aberto**, troca o programa e **mantém todos os seus dados**. Não precisa
