@@ -1,14 +1,22 @@
-# Prospecta · versão para computador
-
-Prospecção de clientes da **Servioeste**, instalada no seu Windows. Você busca empresas no Google Maps e no CNES, vê
-tudo no mapa, organiza o funil de contatos e acompanha retornos, propostas e contratos. Tudo fica salvo no seu
-computador.
-
-<p>
-  <a href="../../releases/latest"><b>⬇️ Baixar a versão mais recente</b></a>
+<p align="center">
+  <img src="assets/logo-servioeste.svg" alt="Servioeste" width="440">
 </p>
 
-Este repositório guarda **só os instaladores**. Não tem código aqui.
+<h1 align="center">Prospecta</h1>
+
+<p align="center">
+  Prospecção de clientes da <b>Servioeste</b>, instalada no seu Windows.<br>
+  Busque empresas no Google Maps e no CNES, veja tudo no mapa, organize o funil de contatos<br>
+  e acompanhe retornos, propostas e contratos. Tudo fica salvo no seu computador.
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img alt="Baixar o Prospecta" src="https://img.shields.io/github/v/release/v2ntechnology/prospecta-desktop-releases?label=baixar&style=for-the-badge&color=6ca33c&logo=windows&logoColor=white"></a>
+  &nbsp;
+  <img alt="Windows 10 e 11" src="https://img.shields.io/badge/Windows-10%20e%2011-6ca33c?style=for-the-badge">
+</p>
+
+<p align="center"><sub>Este repositório guarda <b>só os instaladores</b>. Não tem código aqui.</sub></p>
 
 ---
 
